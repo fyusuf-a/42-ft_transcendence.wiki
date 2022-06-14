@@ -6,3 +6,5 @@ Implementation of an ELO. See [this page](https://medium.com/purple-theory/what-
 ## statistics
 ## the achievements
 ## the friends
+
+One should be able to see their friends' status (online, ingame, etc.)
