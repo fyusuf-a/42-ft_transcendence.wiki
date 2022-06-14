@@ -1,8 +1,8 @@
-Contains:
-- a match history
-- the profile picture
-- the level
-- the statistics
-- the achievements
-- the friends
-of the given user
+Contains for a given user:
+## a match history
+## the profile picture
+## the level
+Implementation of an ELO. See [this page](https://medium.com/purple-theory/what-is-elo-rating-c4eb7a9061e0) for more explanations. If the ELO is in the order of the thousands, `level` could be `ELO / 100` for example.
+## statistics
+## the achievements
+## the friends
