@@ -1,5 +1,6 @@
 Contains:
 
+* the app bars
 * a brief description of the project
 * a link to the subject in pdf
 * a presentation of the team with:
