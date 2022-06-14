@@ -2,14 +2,14 @@
 
 ## [The App Bars](https://github.com/fyusuf-a/ft_transcendence/wiki/Application-wide-components#the-app-bars)
 
-## Channels List
-- tab: joined channels
-- tab: private messages
-- tab: add channel
+## Channels List (component)
+- tab: joined channels (component)
+- tab: private messages (component)
+- tab: join channel (component)
   - list: public and protected channels
     - icon: for protected channels
   - button: create new channel
-- tab: message friend
+- tab: message friend (component)
   - list: friends
 
 ## Message Window / Channel View
