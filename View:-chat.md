@@ -14,17 +14,34 @@
 
 ## Message Window / Channel View
 - title: selected channel/friend
-- list: messages
+- list: users in channel
+  - admin options
+    - mute User
+    - ban User
+    - make User a mod
+  - user options
+    - dm User
+    - block User
+    - friend User
+    - Challenge User
+- list: messages in channel
+  - admin options
+    - mute User
+    - ban User
+    - delete Message (optional?)
+    - make User a mod
+  - user options
+    - dm User
+    - block User
+    - friend User
+    - Challenge User
 - input: message text box
 - button: send
-- admin/mod options (if User is admin/mod)
-  - mute User
-  - ban User
+- admin options:
   - add User to Channel
-  - make User a mod
   - change Channel type
   - change Channel password
-  - delete Message (optional?)
+  
 
 # Routes Needed
 ## Http
