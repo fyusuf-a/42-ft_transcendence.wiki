@@ -3,8 +3,7 @@
 ## [The App Bars](https://github.com/fyusuf-a/ft_transcendence/wiki/Application-wide-components#the-app-bars)
 
 ## Channels List (component)
-- tab: joined channels (component)
-- tab: private messages (component)
+- tab: channels/conversations (component)
 - tab: join channel (component)
   - list: public and protected channels
     - icon: for protected channels
