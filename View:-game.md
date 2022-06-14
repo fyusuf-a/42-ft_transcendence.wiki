@@ -20,12 +20,18 @@
 
 # Routes Needed
 ## Http
-(TBD)
+- `GET` `/matches/`: get ongoing matches
 
 ## Ws
 ### Emit
-(TBD)
+- `game-challenge-random, { options: <gameOptions> }`: request a game with a random opponent
+- `game-challenge-user, { user: <userId: number>, options: <gameOptions> }`: request a game with a random opponent
+- `game-challenge-cancel`: cancel the issued challenge/request
+- `game-move`: action taken by the user during a match (e.g. Move Paddle, User Power-up, etc)
 
 ### Listen
-(TBD)
+- `game-challenge-received`: when a challenge has been issued to the User
+- `game-challenge-accepted`: when a challenge was accepted and a match is starting
+- `game-state`: the current state of the game being played or spectated by the User
+- `game-event`: special events (e.g. Opponent Disconnected, Game Paused, Challenge Timed Out, etc)
 
